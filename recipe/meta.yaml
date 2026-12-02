@@ -1,5 +1,5 @@
 {% set name = "pyvcd" %}
-{% set version = "0.5.1" %}
+{% set version = "0.5.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: cd298f5d9038a8cb98bd4addbd7b4593563e320104957e705de949b9938ed7f7
+  sha256: 3be0e015db9191ab389b6f0bf5d86d665d36c8d903a9c9f2d7818ec806e43187
 
 build:
   noarch: python
